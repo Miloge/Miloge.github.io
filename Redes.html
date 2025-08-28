@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redes Sociales - Sweet Taste</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #df8715;
+      color: #030303;
+    }
+
+    /* Header */
+    header {
+      background-color: #020202;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+    }
+
+    header .logo {
+      height: 150px;
+      width: auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover, nav a.active {
+      color: #ffcc00;
+    }
+
+    /* Redes */
+    .redes {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .redes h1 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #333;
+    }
+
+    .redes-grid {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .red {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      padding: 20px;
+      border-radius: 15px;
+      width: 150px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .red img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 10px;
+    }
+
+    .red p {
+      font-size: 1rem;
+      font-weight: bold;
+      color: white;
+    }
+
+    /* Colores personalizados */
+    .social-instagram {
+      background: #e1306c;
+    }
+
+    .social-whatsapp {
+      background: #25d366;
+    }
+
+    .social-gmail {
+      background: #ea4335;
+    }
+
+    .red:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Footer */
+    footer {
+      background: #000000;
+      color: rgb(247, 135, 7);
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="img/Imagen1.png" alt="Logo Tienda" class="logo">
+  </header>
+
+  <main class="redes">
+    <h1>Síguenos en nuestras redes</h1>
+
+    <div class="redes-grid">
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/sweet_taste1003/" target="_blank" class="red social-instagram">
+        <img src="img/ig.jpeg" alt="Instagram">
+        <p>Instagram</p>
+      </a>
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/573228228711" target="_blank" class="red social-whatsapp">
+        <img src="img/wsap.png" alt="WhatsApp">
+        <p>WhatsApp</p>
+      </a>
+
+      <!-- Gmail -->
+      <a href="sweettaste@gmail.com" target="_blank" class="red social-gmail">
+        <img src="img/gmail.png" alt="Gmail">
+        <p>Gmail:
+            Sweettaste@gmail.com
+        </p>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Sweet Taste - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>

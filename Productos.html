@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestros Productos</title>
+  <style>
+    /* Estilos generales */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f97316; /* Naranja */
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      color: rgb(223, 47, 23);
+    }
+
+    /* Contenedor de productos en GRID */
+    .productos-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+      gap: 20px;
+      padding: 20px;
+    }
+
+    /* Tarjetas de producto */
+    .producto {
+      background: rgb(235, 184, 74);
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease;
+    }
+
+    .producto:hover {
+      transform: scale(1.05);
+    }
+
+    /* Imagen de producto */
+    .producto img {
+      width: 50%;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    /* Nombre */
+    .producto h2 {
+      font-size: 30px;
+      margin: 10px 0 5px 0;
+      color: #f7f7f7;
+    }
+
+    /* Precio */
+    .producto p {
+      font-size: 16px;
+      font-weight: bold;
+      color: #e90c0c;
+    }
+    /* Botón de carrito */
+.btn-carrito {
+  display: inline-block;
+  background: #e68920;
+  color: white;
+  border: black;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-carrito:hover {
+  background: #d8a80a;
+  transform: scale(1.05);
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nuestros Productos</h1>
+  <!-- Carrito -->
+  <div id="carrito-container">
+    <button id="btn-carrito">
+      🛒 Carrito (<span id="carrito-contador">0</span>)
+    </button>
+    <div id="carrito">
+      <h3>Carrito de Compras</h3>
+      <ul id="carrito-lista"></ul>
+      <p id="carrito-total">Total: $0</p>
+    </div>
+  </div>
+  </header>
+
+  <main class="productos-container">
+    <div class="producto">
+      <img src="img/descarga.jpeg" alt="Producto 1">
+      <h2>Corn Tradicional</h2>
+      <p>$2.500</p>
+       <button class="btn-carrito">Añadir al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="img/con queso.jpg" alt="Producto 2">
+      <h2>Corn con Queso</h2>
+      <p>$3.000</p>
+       <button class="btn-carrito">Añadir al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="img/bocadillo.jpeg" alt="Producto 3">
+      <h2>Producto 3</h2>
+      <p>$3.500</p>
+       <button class="btn-carrito">Añadir al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="img/amarillo.jpg" alt="Producto 4">
+      <h2>Coctel Verano</h2>
+      <p>$5.000</p>
+       <button class="btn-carrito">Añadir al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="img/azul.jpg" alt="Producto 5">
+      <h2>Coctel Maritimo</h2>
+      <p>$4.500</p>
+       <button class="btn-carrito">Añadir al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="img/verde.jpeg" alt="Producto 6">
+      <h2>Coctel Selvatico</h2>
+      <p>$5.500</p>
+       <button class="btn-carrito">Añadir al carrito</button>
+    </div>
+  </main>
+</body>
+</html>
